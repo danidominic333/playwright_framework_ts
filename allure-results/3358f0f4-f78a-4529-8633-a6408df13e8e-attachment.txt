@@ -1,6 +1,0 @@
-{
-  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQxOTc3LCJlbWFpbCI6ImRhbmlkb21pbmljQGdtYWlsLmNvbSIsImlhdCI6MTc5ODU3MDIyNSwiZXhwIjoxNzk5MTc1MDI1fQ.e3kyeXou1QaAI5Bw8NGbEVgqFsnttzxDeNHXg49clg8',
-  bookingId: 125320,
-  bookingReference: 'D-XHBJYC'
-}
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQxOTc3LCJlbWFpbCI6ImRhbmlkb21pbmljQGdtYWlsLmNvbSIsImlhdCI6MTc5ODU3MDIyNSwiZXhwIjoxNzk5MTc1MDI1fQ.e3kyeXou1QaAI5Bw8NGbEVgqFsnttzxDeNHXg49clg8

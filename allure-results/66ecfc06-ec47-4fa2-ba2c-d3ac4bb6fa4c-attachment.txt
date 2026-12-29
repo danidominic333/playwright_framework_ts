@@ -1,2 +1,0 @@
-{ token: undefined, bookingId: 125311, bookingReference: 'D-WNHAL5' }
-undefined
