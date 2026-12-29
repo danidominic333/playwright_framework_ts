@@ -7,7 +7,7 @@ export interface TestConfig {
     headless: boolean;
     slowMo: number;
     timeout: number;
-    retires: number;
+    retries: number;
     viewport: {
         width: number;
         height: number;
@@ -34,13 +34,14 @@ export interface TestConfig {
 }
 
 // Load enviroment-specific config
-function getEnvvironment(): string {
+function getEnvironment(): string {
     return process.env.TEST_ENV || 'dev';
 }
 
 // Base configuration
 const baseConfig: TestConfig = {
     baseURL: process.env.API_BASEPATH || 'https://my.sample.com/api/', // your api base path
+    browser: (process.env.BROWSER as any) || 'chromium',
     headless: process.env.HEADLESS === 'true',
     slowMo: parseInt(process.env.SLOW_MO || '0'),
     timeout: parseInt(process.env.TIMEOUT || '30000'),
@@ -79,7 +80,7 @@ const environments: Record<string, Partial<TestConfig>> = {
     },
     qa: {
         headless: false,
-        retires: 1,
+        retries: 1,
     },
     ci: {
         headless: true,

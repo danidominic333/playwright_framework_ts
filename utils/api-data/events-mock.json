@@ -1,0 +1,79 @@
+{
+    "success": true,
+    "data": [
+        {
+            "id": 1,
+            "title": "Street Food Festival",
+            "description": "Celebrate the Festival of Lights at the grandest Diwali Mela in North India. Enjoy 200+ stalls of artisanal crafts, street food, folk performances, fireworks, and cultural showcases spanning three vibrant evenings.",
+            "category": "Festival",
+            "venue": "Pragati Maidan Exhibition Grounds",
+            "city": "Delhi",
+            "eventDate": "2026-10-20T17:00:00.000Z",
+            "price": "100",
+            "totalSeats": 500,
+            "availableSeats": 450,
+            "imageUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=800",
+            "isStatic": true,
+            "userId": null,
+            "createdAt": "2026-09-14T02:39:14.874Z",
+            "updatedAt": "2026-11-15T09:02:15.239Z"
+        },
+        {
+            "id": 2,
+            "title": "Bollywood Blast",
+            "description": "An unforgettable evening of live music performed by A-list playback singers under the open Mumbai sky. Featuring chart-toppers from the last three decades with a stunning light show and pyrotechnics.",
+            "category": "Concert",
+            "venue": "Dome, NSCI SVP Stadium, Worli",
+            "city": "Mumbai",
+            "eventDate": "2026-07-11T19:00:00.000Z",
+            "price": "1000",
+            "totalSeats": 50,
+            "availableSeats": 48,
+            "imageUrl": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800",
+            "isStatic": true,
+            "userId": null,
+            "createdAt": "2026-09-14T02:39:14.864Z",
+            "updatedAt": "2026-12-15T18:59:33.732Z"
+        },
+        {
+            "id": 3,
+            "title": "Christmas Workshop",
+            "description": "A premier christmas experience workshop",
+            "category": "Conference",
+            "venue": "Bangalore, TownHall",
+            "city": "Bangalore",
+            "eventDate": "2026-04-18T09:00:00.000Z",
+            "price": "1500",
+            "totalSeats": 30,
+            "availableSeats": 25,
+            "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800",
+            "isStatic": true,
+            "userId": null,
+            "createdAt": "2026-09-14T02:39:14.852Z",
+            "updatedAt": "2026-10-15T09:57:28.825Z"
+        },
+        {
+            "id": 4,
+            "title": "Test Conference in Hyderabad",
+            "description": "A premier technology conference bringing together 500+ industry leaders, startup founders, and engineers for two days of keynotes, workshops, and networking. Topics include AI/ML, cloud infrastructure, DevSecOps, and the future of the Indian tech ecosystem.",
+            "category": "Conference",
+            "venue": "Hyderabad, Hitech city",
+            "city": "Hyderabad",
+            "eventDate": "2026-04-18T09:00:00.000Z",
+            "price": "2000",
+            "totalSeats": 150,
+            "availableSeats": 130,
+            "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800",
+            "isStatic": true,
+            "userId": null,
+            "createdAt": "2026-09-14T02:39:14.852Z",
+            "updatedAt": "2026-10-15T09:57:28.825Z"
+        }
+    ],
+    "pagination": {
+        "total": 4,
+        "page": 1,
+        "limit": 12,
+        "totalPages": 1
+    }
+}

@@ -1,7 +1,7 @@
 import { type APIRequestContext, type APIResponse, request } from '@playwright/test';
-import { logger } from '../utilities/logger';
+// import { logger } from '../utilities/logger';
 import { config } from '../config/test-config';
-import { getApiTokenFromStorage } from './api-setupUrl';
+// import { getApiTokenFromStorage } from './api-setupUrl';
 
 export interface ApiClientOptions {
     baseURL?: string;
@@ -38,7 +38,7 @@ export class ApiClient {
             extraHTTPHeaders: this.defaultHeaders,
             ignoreHTTPSErrors: true,
         });
-        logger.info('API Client initialized', { baseURL: this.baseURL });
+        // logger.info('API Client initialized', { baseURL: this.baseURL });
     }
 
     async initForum(fType: string): Promise<void> {
@@ -52,7 +52,7 @@ export class ApiClient {
     async dispose(): Promise<void> {
         if (this.context) {
             await this.context.dispose();
-            logger.info('API Client disposed');
+            // logger.info('API Client disposed');
         }
     }
 
@@ -60,8 +60,8 @@ export class ApiClient {
      * GET request
      */
     async get(endpoint: string, options?: RequestOptions): Promise<APIResponse> {
-        logger.info(`Making GET request to ${this.baseURL}${endpoint} with params: ${JSON.stringify(options?.params)}`);
-        logger.info(`API GET Request`, { endpoint, params: options?.params });
+        // logger.info(`Making GET request to ${this.baseURL}${endpoint} with params: ${JSON.stringify(options?.params)}`);
+        // logger.info(`API GET Request`, { endpoint, params: options?.params });
         const startTime = Date.now();
 
         try {
@@ -75,7 +75,7 @@ export class ApiClient {
             this.logResponse(response, 'GET', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API GET Request failed', { endpoint, error });
+            // logger.error('API GET Request failed', { endpoint, error });
             throw error;
         }
     }
@@ -84,9 +84,9 @@ export class ApiClient {
      * POST request
      */
     async post(endpoint: string, data?: any, options?: RequestOptions): Promise<APIResponse> {
-        logger.info(`API POST Request`, { endpoint, hasData: !!data });
+        // logger.info(`API POST Request`, { endpoint, hasData: !!data });
         const startTime = Date.now();
-        logger.info(`Making POST request to ${this.baseURL}${endpoint} with data: ${JSON.stringify(data)}`);
+        // logger.info(`Making POST request to ${this.baseURL}${endpoint} with data: ${JSON.stringify(data)}`);
         try {
             const response = await this.context.post(endpoint, {
                 data,
@@ -99,15 +99,15 @@ export class ApiClient {
             this.logResponse(response, 'POST', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API POST Request failed', { endpoint, error });
+            // logger.error('API POST Request failed', { endpoint, error });
             throw error;
         }
     }
 
     async postMultipart(endpoint: string, multipartData: any): Promise<APIResponse> {
-        logger.info(`API POST Multipart Request`, { endpoint, hasData: !!multipartData });
+        // logger.info(`API POST Multipart Request`, { endpoint, hasData: !!multipartData });
         const startTime = Date.now();
-        logger.info(`Making POST request to ${this.baseURL}${endpoint} with data: ${JSON.stringify(multipartData)}`);
+        // logger.info(`Making POST request to ${this.baseURL}${endpoint} with data: ${JSON.stringify(multipartData)}`);
 
         const newContextMultipart = await request.newContext({
             baseURL: this.baseURL,
@@ -124,7 +124,7 @@ export class ApiClient {
             this.logResponse(response, 'POST_MULTIPART', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API POST Multipart Request failed', { endpoint, error });
+            // logger.error('API POST Multipart Request failed', { endpoint, error });
             throw error;
         } finally {
             await newContextMultipart.dispose();
@@ -135,7 +135,7 @@ export class ApiClient {
      * PUT request
      */
     async put(endpoint: string, data?: any, options?: RequestOptions): Promise<APIResponse> {
-        logger.info(`API PUT Request`, { endpoint, hasData: !!data });
+        // logger.info(`API PUT Request`, { endpoint, hasData: !!data });
         const startTime = Date.now();
 
         try {
@@ -150,7 +150,7 @@ export class ApiClient {
             this.logResponse(response, 'PUT', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API PUT Request failed', { endpoint, error });
+            // logger.error('API PUT Request failed', { endpoint, error });
             throw error;
         }
     }
@@ -159,7 +159,7 @@ export class ApiClient {
      * PATCH request
      */
     async patch(endpoint: string, data?: any, options?: RequestOptions): Promise<APIResponse> {
-        logger.info(`API PATCH Request`, { endpoint, hasData: !!data });
+        // logger.info(`API PATCH Request`, { endpoint, hasData: !!data });
         const startTime = Date.now();
 
         try {
@@ -174,7 +174,7 @@ export class ApiClient {
             this.logResponse(response, 'PATCH', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API PATCH Request failed', { endpoint, error });
+            // logger.error('API PATCH Request failed', { endpoint, error });
             throw error;
         }
     }
@@ -183,7 +183,7 @@ export class ApiClient {
      * DELETE request
      */
     async delete(endpoint: string, options?: RequestOptions): Promise<APIResponse> {
-        logger.info(`API DELETE Request`, { endpoint });
+        // logger.info(`API DELETE Request`, { endpoint });
         const startTime = Date.now();
 
         try {
@@ -197,7 +197,7 @@ export class ApiClient {
             this.logResponse(response, 'DELETE', endpoint, duration);
             return response;
         } catch (error) {
-            logger.error('API DELETE Request failed', { endpoint, error });
+            // logger.error('API DELETE Request failed', { endpoint, error });
             throw error;
         }
     }
@@ -207,7 +207,7 @@ export class ApiClient {
      */
     setAuthToken(token: string): void {
         this.defaultHeaders['Authorization'] = `Bearer ${token}`;
-        logger.info('Auth token set');
+        // logger.info('Auth token set');
     }
 
     /**
@@ -215,7 +215,7 @@ export class ApiClient {
      */
     removeAuthToken(): void {
         delete this.defaultHeaders['Authorization'];
-        logger.info('Auth token removed');
+        // logger.info('Auth token removed');
     }
 
     /**
@@ -223,7 +223,7 @@ export class ApiClient {
      */
     setHeader(key: string, value: string): void {
         this.defaultHeaders[key] = value;
-        logger.debug('Custom header set', { key });
+        // logger.debug('Custom header set', { key });
     }
 
     /**
@@ -233,7 +233,7 @@ export class ApiClient {
         try {
             return await response.json();
         } catch (error) {
-            logger.error('Failed to parse JSON response', { error });
+            // logger.error('Failed to parse JSON response', { error });
             throw error;
         }
     }
@@ -245,7 +245,7 @@ export class ApiClient {
         try {
             return await response.text();
         } catch (error) {
-            logger.error('Failed to get text response', { error });
+            // logger.error('Failed to get text response', { error });
             throw error;
         }
     }
@@ -257,14 +257,14 @@ export class ApiClient {
         const actualStatus = response.status();
         if (actualStatus !== expectedStatus) {
             const body = await this.getTextBody(response);
-            logger.error('Status assertion failed', {
-                expected: expectedStatus,
-                actual: actualStatus,
-                body,
-            });
+            // logger.error('Status assertion failed', {
+            //     expected: expectedStatus,
+            //     actual: actualStatus,
+            //     body,
+            // });
             throw new Error(`Expected status ${expectedStatus}, got ${actualStatus}`);
         }
-        logger.info('Status assertion passed', { status: expectedStatus });
+        // logger.info('Status assertion passed', { status: expectedStatus });
     }
 
     /**
@@ -273,13 +273,13 @@ export class ApiClient {
     async assertOk(response: APIResponse): Promise<void> {
         if (!response.ok()) {
             const body = await this.getTextBody(response);
-            logger.error('OK assertion failed', {
-                status: response.status(),
-                body,
-            });
+            // logger.error('OK assertion failed', {
+            //     status: response.status(),
+            //     body,
+            // });
             throw new Error(`Response not OK: ${response.status()}`);
         }
-        logger.info('OK assertion passed', { status: response.status() });
+        // logger.info('OK assertion passed', { status: response.status() });
     }
 
     /**
@@ -290,13 +290,13 @@ export class ApiClient {
         const statusText = response.statusText();
         const level = status >= 400 ? 'error' : status >= 300 ? 'warn' : 'info';
 
-        logger[level](`API ${method} Response`, {
-            endpoint,
-            status,
-            statusText,
-            duration: `${duration}ms`,
-            ok: response.ok(),
-        });
+        // logger[level](`API ${method} Response`, {
+        //     endpoint,
+        //     status,
+        //     statusText,
+        //     duration: `${duration}ms`,
+        //     ok: response.ok(),
+        // });
     }
 
 }

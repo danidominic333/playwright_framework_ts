@@ -1,0 +1,30 @@
+[
+    {
+        "eventTitle": "Hollywood Monsoon Night — Los Angeles",
+        "eventType": "Concert",
+        "eventCity": "Los Angeles",
+        "customer": {
+            "cName": "Test User1",
+            "cEmail": "testuser1@abc.com",
+            "cPhone": "+91 89089 34030"
+        },
+        "noOfTickets": "1",
+        "refund": "Eligible for refund.",
+        "referenceNo": "",
+        "totalCost": ""
+    },
+    {
+        "eventTitle": "Dilli Diwali Mela",
+        "eventType": "Festival",
+        "eventCity": "Los Angeles",
+        "customer": {
+            "cName": "Test User2",
+            "cEmail": "testuser2@abc.com",
+            "cPhone": "+91 89089 34032"
+        },
+        "noOfTickets": "2",
+        "refund": "Not eligible for refund.",
+        "referenceNo": "",
+        "totalCost": ""
+    }
+]

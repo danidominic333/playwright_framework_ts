@@ -1,0 +1,14 @@
+{
+  title: 'Rahul Shetty Academy',
+  ticketCount: '1',
+  status: 'confirmed',
+  refNumber: 'W-C8CAPU',
+  totalCost: '$1,500'
+}
+{
+  title: 'Upcoming Events',
+  ticketCount: '2',
+  status: 'confirmed',
+  refNumber: 'D-880WCZ',
+  totalCost: '$600'
+}

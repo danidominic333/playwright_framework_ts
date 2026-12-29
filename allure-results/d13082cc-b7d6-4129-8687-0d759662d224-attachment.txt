@@ -1,0 +1,14 @@
+{
+  title: 'World Tech Summit',
+  ticketCount: '1',
+  status: 'confirmed',
+  refNumber: 'W-FQBQN4',
+  totalCost: '$1,500'
+}
+{
+  title: 'Dilli Diwali Mela',
+  ticketCount: '2',
+  status: 'confirmed',
+  refNumber: 'D-4F92HG',
+  totalCost: '$600'
+}

@@ -1,0 +1,76 @@
+{
+  success: true,
+  data: [
+    {
+      id: 107681,
+      eventId: 285,
+      userId: 41977,
+      customerName: 'Dani Dominic',
+      customerEmail: 'danidominic@gmail.com',
+      customerPhone: '12069921743',
+      quantity: '5',
+      totalPrice: '50',
+      status: 'confirmed',
+      bookingRef: 'D-Q4OEL8',
+      createdAt: '2026-12-16T19:05:01.006Z',
+      updatedAt: '2026-12-16T19:05:01.006Z',
+      event: [Object]
+    }
+  ],
+  pagination: { total: 1, page: 1, limit: 10, totalPages: 1 }
+}
+{
+  id: 285,
+  title: 'Updated Event Title',
+  description: 'Celebrate the Festival of Lights at the grandest Diwali Mela in North India. Enjoy 200+ stalls of artisanal crafts, street food, folk performances, fireworks, and cultural showcases spanning three vibrant evenings.',
+  category: 'Festival',
+  venue: 'Pragati Maidan Exhibition Grounds',
+  city: 'Delhi',
+  eventDate: '2026-10-20T17:00:00.000Z',
+  price: '300',
+  totalSeats: 10000,
+  availableSeats: 8,
+  imageUrl: 'https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=800',
+  isStatic: true,
+  userId: null,
+  createdAt: '2026-09-14T02:39:14.874Z',
+  updatedAt: '2026-11-15T09:02:15.239Z'
+}
+{
+  success: true,
+  data: [
+    {
+      id: 107681,
+      eventId: 285,
+      userId: 41977,
+      customerName: 'Dani Dominic',
+      customerEmail: 'danidominic@gmail.com',
+      customerPhone: '12069921743',
+      quantity: '5',
+      totalPrice: '50',
+      status: 'confirmed',
+      bookingRef: 'D-Q4OEL8',
+      createdAt: '2026-12-16T19:05:01.006Z',
+      updatedAt: '2026-12-16T19:05:01.006Z',
+      event: [Object]
+    }
+  ],
+  pagination: { total: 1, page: 1, limit: 10, totalPages: 1 }
+}
+{
+  id: 285,
+  title: 'Updated Event Title',
+  description: 'Celebrate the Festival of Lights at the grandest Diwali Mela in North India. Enjoy 200+ stalls of artisanal crafts, street food, folk performances, fireworks, and cultural showcases spanning three vibrant evenings.',
+  category: 'Festival',
+  venue: 'Pragati Maidan Exhibition Grounds',
+  city: 'Delhi',
+  eventDate: '2026-10-20T17:00:00.000Z',
+  price: '300',
+  totalSeats: 10000,
+  availableSeats: 8,
+  imageUrl: 'https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=800',
+  isStatic: true,
+  userId: null,
+  createdAt: '2026-09-14T02:39:14.874Z',
+  updatedAt: '2026-11-15T09:02:15.239Z'
+}
